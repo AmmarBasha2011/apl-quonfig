@@ -3,7 +3,7 @@
  "package": "quonfig",
  "version": "1.0.0",
  "title": "مكتبة quonfig للغة APL",
- "description": "مكتبة quonfig للغة APL. كلمات عربية للغة APL تلف حزمة quonfig.",
+ "description": "إدارة أعلام الميزات والإعدادات بأسماء عربية: العملاء والتشفير.",
  "entry": "quonfig_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
